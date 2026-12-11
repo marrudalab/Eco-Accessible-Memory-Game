@@ -1,12 +1,12 @@
 # Eco — Jogo de memória acessível
 
-**Jogue agora:** [markuseagle39.github.io/Eco-Accessible-Memory-Game](https://markuseagle39.github.io/Eco-Accessible-Memory-Game/)
+**Jogue agora:** [marrudalab.github.io/Eco-Accessible-Memory-Game](https://marrudalab.github.io/Eco-Accessible-Memory-Game/)
 
 Eco é um jogo de memória no estilo Simon: escute e observe a sequência, depois repita tocando nos lados esquerdo e direito. A cada rodada, a sequência cresce. O jogo funciona em celulares, tablets e computadores, sem instalar nada.
 
 ## Como jogar
 
-1. Abra o [jogo no navegador](https://markuseagle39.github.io/Eco-Accessible-Memory-Game/).
+1. Abra o [jogo no navegador](https://marrudalab.github.io/Eco-Accessible-Memory-Game/).
 2. Escolha a velocidade da sequência: **Rápido**, **Normal** ou **Demorado**.
 3. Ative ou desative **Som** conforme sua preferência. Em aparelhos compatíveis, você também pode controlar a **Vibração**.
 4. Toque em **Iniciar jogo** e preste atenção nos sinais.
